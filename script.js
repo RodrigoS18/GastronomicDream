@@ -9,7 +9,6 @@ let favoritos = JSON.parse(localStorage.getItem('favoritos')) || [];
 
 /**
  * Remove acentos e caracteres especiais de uma string para facilitar buscas.
- * Exemplo: "Café" vira "Cafe".
  */
 function removeracentos(texto) {
     return texto.normalize('NFD').replace(/[\u0300-\u036f]/g, "");
@@ -48,7 +47,6 @@ function alternarFavorito(idDoEstabelecimento) {
 
 /**
  * Percorre todos os botões de favorito na tela e aplica a classe 'favoritado'
- * caso o item correspondente esteja salvo no LocalStorage.
  */
 function sincronizarfavoritos() {
     const botoes = document.querySelectorAll('.btn-favorito');
@@ -62,7 +60,6 @@ function sincronizarfavoritos() {
 
 /**
  * Exibe a lista de histórico de buscas em TODAS as caixas .container-historico da página
- * (atendendo simultaneamente aos formulários de PC e Celular) e oculta os resultados.
  */
 function exibirhistorico() {
     const containerResultados = document.querySelectorAll('.container-resultado');
@@ -110,7 +107,6 @@ function renderizar(lista, elementoOuSeletor) {
 
 /**
  * Gera dinamicamente os SVGs das estrelas de avaliação (cheias, meias e vazias)
- * criando gradientes únicos para evitar conflitos na renderização.
  */
 function criarestrelas(nota, idRestaurante) {
     let estrelashtml = '';
@@ -245,8 +241,7 @@ function renderizarfiltrados(lista) {
 }
 
 /**
- * Lê os seletores dropdown (Especialidade, Horário e Modalidade) e filtra a base
- * de dados cruzando as 3 condições.
+ * Lê os seletores dropdown (Especialidade, Horário e Modalidade) e filtra a base de dados cruzando as 3 condições.
  */
 function aplicarFiltro() {
     const valEsp = document.querySelector('#filtroespecialidade')?.value || 'Todos';
@@ -327,7 +322,7 @@ const estabelecimentos = [
 ];
 
 /* ==========================================================================
-   5. ESCUCHADORES DE EVENTOS (EVENT LISTENERS)
+   5. ESCUTADORES DE EVENTOS (EVENT LISTENERS)
    ========================================================================== */
 
 // Evento disparado quando o documento HTML termina de ser carregado

@@ -492,7 +492,6 @@ label[for="campo-busca"] {
     margin-left: 0.3rem;
 }
 
-/* Botão de Favorito (Coração) */
 .btn-favorito {
     background: none;
     border: none;
@@ -845,24 +844,21 @@ label[for="campo-busca"] {
 
     body::before {
         content: "";
-        position: fixed; /* Essa é a mágica! Fixa o elemento em relação à janela do navegador */
+        position: fixed;
         top: 0;
         left: 0;
-        width: 100vw; /* Toda a largura da janela */
-        height: 100vh; /* Toda a altura da janela inicial */
+        width: 100vw;
+        height: 100vh; 
         
-        /* CHAMADA DA SUA IMAGEM VERTICAL */
         background-image: url('img/walpapercel2.jpeg'); 
         
-        background-size: cover; /* Cobre tudo sem distorcer */
-        background-position: center; /* Centraliza a arte */
+        background-size: cover; 
+        background-position: center; 
         
-        /* Z-INDEX NEGATIVO: Envia essa camada para TRÁS de todo o conteúdo (textos, cards) */
         z-index: -1; 
         
-        /* Otimização para celular: previne repinturas desnecessárias durante o scroll */
         will-change: transform; 
-        opacity: 0.7; /* Ajuste a opacidade conforme necessário */
+        opacity: 0.7; 
     }
 
 
@@ -888,11 +884,11 @@ label[for="campo-busca"] {
     .menu-lateral, .menu-overlay {
     position: fixed;
     top: 0;
-    bottom: 0;           /* Força o elemento a se esticar do topo até o rodapé exato da janela */
+    bottom: 0;           
     left: 0;
     
-    height: 100vh;        /* Fallback para navegadores antigos */
-    height: 100dvh;       /* Dynamic Viewport Height (resolve o problema das barras do celular) */
+    height: 100vh;        
+    height: 100dvh;       
     
     will-change: transform; /* Avisa a GPU do celular para renderizar a animação de forma ultra-suave */
 }
@@ -903,7 +899,7 @@ label[for="campo-busca"] {
     max-width: 320px;   /* Impede que fique gigante em celulares maiores */
     height: 100vh;
     height: 100dvh;     /* Suporte a navegadores mobile modernos (ignora barra de url) */
-    background-color: #a58f7f; /* Sua cor do tema */
+    background-color: #a58f7f; 
     z-index: 1000;
     
     padding: 70px 24px 24px 24px;
@@ -929,7 +925,7 @@ label[for="campo-busca"] {
     background: none;
     border: none;
     color: #333;
-    padding: 10px; /* Área de toque confortável */
+    padding: 10px; 
     line-height: 1;
     cursor: pointer;
   }
@@ -942,7 +938,7 @@ label[for="campo-busca"] {
   }
 
   .menu-links li {
-    border-bottom: 1px solid rgba(0, 0, 0, 0.08); /* Divisória suave */
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08); /* Divisória*/
   }
 
   .menu-links a {
@@ -952,7 +948,7 @@ label[for="campo-busca"] {
     font-weight: 600;
     display: flex;
     align-items: center;
-    padding: 18px 0; /* Garante altura mínima para o polegar tocar */
+    padding: 18px 0; 
   }
 
   /* Fundo Escuro para Tocar e Fechar */
@@ -1060,9 +1056,9 @@ label[for="campo-busca"] {
     align-items: center;
     padding: 0.5rem 0 0 0;
     gap: 2px;
-    position: relative; /* Mantém a lupa e o autocomplete alinhados dentro dele */
-    width: 100%;        /* Deixa o container ocupar o espaço do meio do header */
-    max-width: 250px;   /* Tamanho máximo ideal para tela de celular */
+    position: relative; 
+    width: 100%;        
+    max-width: 250px;   
     margin: 0 auto;     /* Centraliza no meio da tela */
 }
 
@@ -1076,7 +1072,7 @@ label[for="campo-busca"] {
     outline: none;
     border: 1px solid rgb(247, 180, 128);
     border-radius: 20px;
-    padding: 7px 15px 10px 42px; /* Espaço na esquerda de 42px para o texto não ficar em cima da lupa */
+    padding: 7px 15px 10px 42px; 
     font-size: 1rem;
     box-sizing: border-box;
 }
@@ -1091,8 +1087,8 @@ label[for="campo-busca"] {
 /* Lupa / Ícone dentro do Input */
 label[for="campo-busca"] {
     position: absolute;
-    left: 12px;           /* Distância da borda esquerda */
-    top: 50%;             /* Centralização vertical */
+    left: 12px;         
+    top: 50%;             
     transform: translateY(-38%);
     display: flex;
     align-items: center;
@@ -1102,7 +1098,7 @@ label[for="campo-busca"] {
     line-height: 1;
 }
 
-/* Ajuste do SVG se você usar a tag <svg> dentro da label */
+/* Ajuste do SVG*/
 label[for="campo-busca"] svg {
     width: 20px;
     height: 20px;
